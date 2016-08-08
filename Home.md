@@ -35,16 +35,18 @@ Defines wether the form will be submitted. Set this to false, for ajax like form
 
 **EXAMPLE**
 
-`$(document).ready( function() {`
+```
+$(document).ready( function() {
+  $('form').autoStorageMain( { 
+      'submit'       : false,
+      'storageType'  : 'local',
+      'keyStorage'   : 'Any_name_to_Storage', 
+      'exclude'      : ['textfield1', 'textfield2'] 
+   });
+});
+```
 
-    `$('form').autoStorageMain( {`
-        `'submit' 	: false,`
-        `'storageType' 	: 'local',`
-        `'keyStorage' 	: 'Any_name_to_Storage',`
-        `'exclude'	: ['textfield1', 'textfield2']`
-    `});`
 
-`});`
 
 **LICENSE**
 
